@@ -1,0 +1,213 @@
+/* src/styles/clients.css */
+
+/* FULL-BLEED image-forward banner */
+.cl-banner {
+  position: relative;
+  width: 100vw;
+  height: 88vh;
+  min-height: 560px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+.cl-banner img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 28%;
+}
+
+/* darken only the left third where text lives; rest of the team stays bright & clear */
+.cl-banner .cl-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(4, 6, 15, .85) 0%, rgba(4, 6, 15, .6) 30%, rgba(4, 6, 15, .15) 55%, rgba(4, 6, 15, 0) 80%);
+}
+
+.cl-banner .cl-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 120px;
+  background: linear-gradient(to bottom, rgba(4, 6, 15, .7), transparent);
+}
+
+.cl-banner .cl-bot {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 160px;
+  background: linear-gradient(to top, rgba(4, 6, 15, .95), transparent);
+}
+
+.cl-inner {
+  position: relative;
+  z-index: 3;
+  width: min(1180px, 92%);
+  margin: 0 auto;
+  text-align: left;
+}
+
+.cl-inner .cl-eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #7dd3fc;
+  border: 1px solid rgba(125, 211, 252, .4);
+  background: rgba(125, 211, 252, .12);
+  padding: 8px 18px;
+  border-radius: 999px;
+  backdrop-filter: blur(6px);
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-weight: 500;
+}
+
+.cl-inner h2 {
+  font-size: clamp(2.6rem, 6vw, 5rem) !important;
+  font-weight: 700 !important;
+  line-height: .98 !important;
+  letter-spacing: -.02em !important;
+  margin-top: 24px !important;
+  text-shadow: 0 4px 30px rgba(0,0,0,.7) !important;
+  color: #fff !important;
+  font-family: 'Space Grotesk', system-ui, sans-serif !important;
+  text-align: left;
+}
+
+.cl-inner h2 .cl-g {
+  background: linear-gradient(90deg, #2dd4bf, #7dd3fc, #a78bfa);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.cl-inner p {
+  font-size: clamp(1rem, 1.6vw, 1.2rem);
+  color: rgba(255, 255, 255, .85);
+  margin-top: 20px;
+  max-width: 420px;
+  line-height: 1.55;
+  text-shadow: 0 2px 16px rgba(0,0,0,.7);
+  text-align: left;
+}
+
+.cl-cap {
+  position: absolute;
+  bottom: 22px;
+  right: 6%;
+  z-index: 3;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, .65);
+}
+
+.cl-section {
+  position: relative;
+  z-index: 10;
+  width: min(1180px, 92%);
+  margin: 0 auto;
+  padding: 70px 0 100px;
+  color: #fff;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+}
+
+.cl-logos-h {
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, .4);
+  margin: 0 0 26px;
+}
+
+.cl-logos {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+.cl-logo {
+  height: 82px;
+  border: 1px solid rgba(255, 255, 255, .08);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, .03);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all .3s;
+}
+
+.cl-logo:hover {
+  background: rgba(255, 255, 255, .07);
+  border-color: rgba(255, 255, 255, .18);
+  transform: translateY(-3px);
+}
+
+.cl-logo span {
+  font-size: 14px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, .75);
+  text-align: center;
+  padding: 0 10px;
+}
+
+.cl-note {
+  text-align: center;
+  margin-top: 24px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, .35);
+}
+
+.cl-foot {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.cl-cta {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 10px;
+  overflow: hidden;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, .2);
+  transition: box-shadow .3s;
+}
+
+.cl-cta:hover {
+  box-shadow: 0 0 30px rgba(125, 211, 252, .25);
+}
+
+.cl-cta .cl-t {
+  background: #fff;
+  color: #04060f;
+  padding: 14px 26px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.cl-cta .cl-a {
+  background: rgba(255, 255, 255, .06);
+  color: #fff;
+  padding: 14px 16px;
+  border-left: 1px solid rgba(255, 255, 255, .2);
+}
+
+@media (max-width: 860px) {
+  .cl-banner .cl-scrim {
+    background: linear-gradient(to top, rgba(4, 6, 15, .9) 20%, rgba(4, 6, 15, .3));
+  }
+  .cl-logos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
